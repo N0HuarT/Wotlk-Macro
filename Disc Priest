@@ -1,0 +1,85 @@
+MACRO 16777230 " " INV_Misc_QuestionMark
+#showtooltip
+/cast [flyable] Sunreaver Dragonhawk; Mechano-hog
+END
+MACRO 16777232 "!levi" INV_Misc_QuestionMark
+#showtooltip
+/cancelaura Levitate
+/stopcasting
+/dismount
+END
+MACRO 16777225 "Abolish" INV_Misc_QuestionMark
+#showtooltip
+/stopspelltarget
+/cast [@mouseover,help,nodead,exists][] Abolish Disease
+END
+MACRO 16777219 "burst" Spell_Holy_FlashHeal
+#showtooltip
+/cast [@mouseover, harm,exist] Smite; [help,@mouseover][] Flash Heal;
+END
+MACRO 16777226 "CureDisease" INV_Misc_QuestionMark
+#showtooltip
+/stopspelltarget
+/cast [@mouseover,help,nodead,exists][] Cure Disease
+END
+MACRO 16777224 "Dispel" INV_Misc_QuestionMark
+#showtooltip
+/stopspelltarget
+/cast [@mouseover,help,nodead,exists][] Dispel Magic
+END
+MACRO 16777218 "DOT" Spell_Holy_Renew
+#showtooltip
+/castsequence [harm] reset=2 Shadow Word: Pain, Devouring Plague; [help, @mouseover, exists] Renew; [help, @focus, exists] Renew; [help][] Renew
+END
+MACRO 16777237 "Eheal" INV_Misc_QuestionMark
+#showtooltip Divine Hymn
+/cast Inner Focus
+/cast [@player] Divine Hymn
+END
+MACRO 16777235 "fw" INV_Misc_QuestionMark
+#showtooltip
+/cast [@mouseover,help,nodead,exists][] Fear Ward
+END
+MACRO 16777227 "Levitate" INV_Misc_QuestionMark
+#showtooltip
+/stopspelltarget
+/cast [@mouseover,help,nodead,exists][] Levitate
+END
+MACRO 16777229 "mDispell" INV_Misc_QuestionMark
+#showtooltip
+/cast !Mass Dispel
+END
+MACRO 16777217 "penance" Spell_Holy_Penance
+#showtooltip
+/cast [@mouseover,help,nodead] Penance; [@mouseover,harm,nodead] Penance; [help] Penance; 
+END
+MACRO 16777222 "pet" INV_Misc_QuestionMark
+#showtooltip Shadowfiend
+/cast [@mouseover,help,nodead][@focus,help,nodead][help] Shadowfiend
+/stopmacro [help]
+/target [@mouseover,help,nodead] target
+/cast Shadowfiend
+END
+MACRO 16777231 "pi" INV_Misc_QuestionMark
+#showtooltip Power Infusion
+/cast [@mouseover,help,nodead][help] Power Infusion
+/run if UnitIsFriend("player","target")then SendChatMessage("dnt tell any i casted  PI on you :)","WHISPER",nil,UnitName("target"))end
+END
+MACRO 16777223 "PoM" INV_Misc_QuestionMark
+#showtooltip
+/cast [@mouseover,harm,nodead]Shadow Word: Death; [@party1,help,nodead][@mouseover,help,nodead][help][]Prayer of Mending
+END
+MACRO 16777236 "ps" INV_Misc_QuestionMark
+#showtooltip Pain Suppression
+/cast [@mouseover,help,nodead][help] Pain Suppression
+/run if UnitIsFriend("player","target")then SendChatMessage("i casted PS on you - Why so Soft? bruh","WHISPER",nil,UnitName("target"))end
+END
+MACRO 16777228 "Res" INV_Misc_QuestionMark
+#showtooltip
+/cast [@mouseover,help,nodead,exists][] Resurrection
+END
+MACRO 16777220 "Shield" INV_Misc_QuestionMark
+#showtooltip
+/cast [@mouseover,help,nodead][help] Power Word: Shield
+/cast [@mouseover,harm,nodead][harm] Holy Fire;Power Word: Shield
+END
